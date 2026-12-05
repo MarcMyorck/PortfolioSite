@@ -67,3 +67,13 @@ class SiteFooter extends HTMLElement {
   }
 }
 customElements.define('site-footer', SiteFooter);
+
+// Video consent (click-to-load YouTube)
+const consentCss = document.createElement('link');
+consentCss.rel = 'stylesheet';
+consentCss.href = '/css/video-consent.css';
+document.head.appendChild(consentCss);
+
+const consentJs = document.createElement('script');
+consentJs.src = '/js/video-consent.js';
+document.head.appendChild(consentJs);
