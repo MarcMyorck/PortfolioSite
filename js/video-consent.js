@@ -33,7 +33,7 @@
 (function () {
   'use strict';
 
-  var PRIVACY_URL = '/datenschutz.html';
+  var PRIVACY_URL = '/datenschutz/';
 
   var PROVIDERS = {
     youtube:  { name: 'YouTube (Google)', host: 'www.youtube-nocookie.com', button: 'Load video' },
